@@ -1,0 +1,32 @@
+1. Features
+Add, view, update, and deactivate employees.
+Set annual leave balances for employees.
+Submit leave requests.
+Approve or reject leave requests.
+Automatically deduct approved leave days.
+Prevent overlapping leave requests.
+Prevent requests exceeding available leave balance.
+View pending and completed requests.
+Search employee leave history.
+Generate employee-wise leave reports.
+Export leave records to CSV.
+
+2. Project folder structure
+Digital_Employee_Leave_Management/
+│
+├── main.py
+├── employee_manager.py
+├── leave_manager.py
+├── storage.py
+├── validators.py
+├── report_manager.py
+│
+├── data/
+│   ├── employees.json
+│   └── leaves.json
+│
+├── reports/
+│
+├── requirements.txt
+├── .gitignore
+└── README.md
